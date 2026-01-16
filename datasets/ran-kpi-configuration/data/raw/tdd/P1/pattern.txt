@@ -1,0 +1,5 @@
+dl_UL_TransmissionPeriodicity                                 = 6;
+nrofDownlinkSlots                                             = 6;
+nrofDownlinkSymbols                                           = 6;
+nrofUplinkSlots                                               = 3;
+nrofUplinkSymbols                                             = 4;

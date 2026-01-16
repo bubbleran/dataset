@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite this repository and the specific dataset(s)."
+title: "Open Telco Datasets (BubbleRAN)"
+type: dataset
+authors:
+  - name: "BubbleRAN"
+    email: "info@bubbleran.com"
+repository-code: "https://github.com/<ORG>/<REPO>"
+license: "CC-BY-SA-4.0"
+keywords:
+  - "5G"
+  - "RAN"
+  - "telecommunications"
+  - "dataset"
+  - "O-RAN"
+  - "KPI"
+  - "anomaly detection"
+preferred-citation:
+  type: dataset
+  title: "Open Telco Datasets (BubbleRAN)"
+  authors:
+    - name: "BubbleRAN"
+  year: 2026
+  license: "CC-BY-SA-4.0"

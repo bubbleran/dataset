@@ -1,0 +1,48 @@
+id: anomaly-detection-persistent-interference
+title: "Persistent Interference Anomaly Detection Dataset (n41, Faraday cage)"
+owner: "BubbleRAN"
+consumer: ""
+author: "Mohamed Ali Msadek"
+version: "1.0"
+grade: "dev"
+license: "CC BY-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+copyright: "BubbleRAN 2026"
+date_produced: "2026-01-16"
+last_updated: "2026-01-16"
+format: "csv"
+duration: "~2 hours"
+granularity: "1s"
+location:
+  name: "Sophia-Antipolis, France"
+  gps: [43.61450248594201, 7.071039166117449]
+contact: "info@bubbleran.com"
+tags:
+  - "5G"
+  - "RAN"
+  - "n41"
+  - "KPI"
+  - "anomaly-detection"
+  - "interference"
+scenario:
+  environment: "Laboratory, indoor"
+  interference: "Single UE"
+  ue: "Quectel RM520N-GL"
+  los: "Faraday cage, < 1 m distance"
+  mobility: "stationary"
+  traffic_model: "Downlink and Uplink TCP traffic generated using iperf"
+radio:
+  frontend: "SDR"
+  usrp: "B210"
+  band: "n41"
+label:
+  name: "persistent_anomaly"
+  type: "binary"
+  meaning:
+    0: "normal"
+    1: "persistent interference (anomaly)"
+persistent_anomaly_configuration:
+  p0_nominal: -96
+  max_rxgain: 114
+  att_tx: 0
+  att_rx: 0

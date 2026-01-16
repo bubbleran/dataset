@@ -1,0 +1,2356 @@
+[
+    {
+        "timestamp_utc": "2026-01-15T13:50:37.163241+00:00",
+        "chunk_start": "2026-01-15T13:49:24",
+        "chunk_end": "2026-01-15T13:50:23",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 1.97847318649292,
+            "is_anomalous": true,
+            "severity_ratio": 0.05,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.3291,
+                "threshold": 0.3089,
+                "kpi_severity": 1.0653
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:50:49.015607+00:00",
+        "chunk_start": "2026-01-15T13:49:37",
+        "chunk_end": "2026-01-15T13:50:36",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 2.9683401584625244,
+            "is_anomalous": true,
+            "severity_ratio": 0.07,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.6745,
+                "threshold": 0.3089,
+                "kpi_severity": 11.8944
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:51:01.066772+00:00",
+        "chunk_start": "2026-01-15T13:49:48",
+        "chunk_end": "2026-01-15T13:50:47",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 8.761414527893066,
+            "is_anomalous": true,
+            "severity_ratio": 0.22,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 6.5047,
+                "threshold": 0.3089,
+                "kpi_severity": 21.0558
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:51:14.913152+00:00",
+        "chunk_start": "2026-01-15T13:50:02",
+        "chunk_end": "2026-01-15T13:51:01",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.452337741851807,
+            "is_anomalous": true,
+            "severity_ratio": 0.11,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 10.1079,
+                "threshold": 0.3089,
+                "kpi_severity": 32.7193
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:51:25.883805+00:00",
+        "chunk_start": "2026-01-15T13:50:13",
+        "chunk_end": "2026-01-15T13:51:12",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 5.608666896820068,
+            "is_anomalous": true,
+            "severity_ratio": 0.14,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 12.9407,
+                "threshold": 0.3089,
+                "kpi_severity": 41.8891
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:51:37.023753+00:00",
+        "chunk_start": "2026-01-15T13:50:24",
+        "chunk_end": "2026-01-15T13:51:23",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 11.53488826751709,
+            "is_anomalous": true,
+            "severity_ratio": 0.29,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4494,
+                "threshold": 0.3089,
+                "kpi_severity": 50.0098
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.4858,
+                "threshold": 0.2135,
+                "kpi_severity": 2.2757
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 55.6786,
+                "threshold": 1.434,
+                "kpi_severity": 38.8266
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:51:48.852588+00:00",
+        "chunk_start": "2026-01-15T13:50:36",
+        "chunk_end": "2026-01-15T13:51:35",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 22.878982543945312,
+            "is_anomalous": true,
+            "severity_ratio": 0.57,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4557,
+                "threshold": 0.3089,
+                "kpi_severity": 50.0302
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 3.5775,
+                "threshold": 0.2135,
+                "kpi_severity": 16.7588
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 555.5965,
+                "threshold": 1.434,
+                "kpi_severity": 387.4367
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:52:00.251812+00:00",
+        "chunk_start": "2026-01-15T13:50:48",
+        "chunk_end": "2026-01-15T13:51:47",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 43.71472930908203,
+            "is_anomalous": true,
+            "severity_ratio": 1.09,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4601,
+                "threshold": 0.3089,
+                "kpi_severity": 50.0444
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 6.663,
+                "threshold": 0.2135,
+                "kpi_severity": 31.2128
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 3.7882,
+                "threshold": 2.2122,
+                "kpi_severity": 1.7124
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1058.8845,
+                "threshold": 1.434,
+                "kpi_severity": 738.3968
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:52:11.032603+00:00",
+        "chunk_start": "2026-01-15T13:50:59",
+        "chunk_end": "2026-01-15T13:51:58",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 66.1270980834961,
+            "is_anomalous": true,
+            "severity_ratio": 1.65,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 2.8978,
+                "threshold": 1.5947,
+                "kpi_severity": 1.8171
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4651,
+                "threshold": 0.3089,
+                "kpi_severity": 50.0606
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 9.4969,
+                "threshold": 0.2135,
+                "kpi_severity": 44.4882
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 5.5519,
+                "threshold": 2.2122,
+                "kpi_severity": 2.5097
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1518.8325,
+                "threshold": 1.434,
+                "kpi_severity": 1059.1345
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:52:22.643823+00:00",
+        "chunk_start": "2026-01-15T13:51:10",
+        "chunk_end": "2026-01-15T13:52:09",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 82.61720275878906,
+            "is_anomalous": true,
+            "severity_ratio": 2.06,
+            "violations": 7,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors",
+                "kpm_drb_ue_thp_ul",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 4.4536,
+                "threshold": 1.5947,
+                "kpi_severity": 2.7927
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4813,
+                "threshold": 0.3089,
+                "kpi_severity": 50.1131
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 12.3372,
+                "threshold": 0.2135,
+                "kpi_severity": 57.7935
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 7.3144,
+                "threshold": 2.2122,
+                "kpi_severity": 3.3065
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1982.214,
+                "threshold": 1.434,
+                "kpi_severity": 1382.2665
+            },
+            {
+                "feature_id": "kpm_drb_ue_thp_ul",
+                "reconstruction_error": 679.8952,
+                "threshold": 544.5427,
+                "kpi_severity": 1.2486
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 3.9402,
+                "threshold": 3.9392,
+                "kpi_severity": 1.0002
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:52:33.861747+00:00",
+        "chunk_start": "2026-01-15T13:51:21",
+        "chunk_end": "2026-01-15T13:52:20",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 97.30225372314453,
+            "is_anomalous": true,
+            "severity_ratio": 2.43,
+            "violations": 7,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors",
+                "kpm_drb_ue_thp_ul",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 5.9945,
+                "threshold": 1.5947,
+                "kpi_severity": 3.7589
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4774,
+                "threshold": 0.3089,
+                "kpi_severity": 50.1004
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 15.1537,
+                "threshold": 0.2135,
+                "kpi_severity": 70.9874
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 8.9079,
+                "threshold": 2.2122,
+                "kpi_severity": 4.0268
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 2443.8752,
+                "threshold": 1.434,
+                "kpi_severity": 1704.1988
+            },
+            {
+                "feature_id": "kpm_drb_ue_thp_ul",
+                "reconstruction_error": 742.0927,
+                "threshold": 544.5427,
+                "kpi_severity": 1.3628
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 4.867,
+                "threshold": 3.9392,
+                "kpi_severity": 1.2355
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:52:45.079022+00:00",
+        "chunk_start": "2026-01-15T13:51:33",
+        "chunk_end": "2026-01-15T13:52:32",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 77.94029235839844,
+            "is_anomalous": true,
+            "severity_ratio": 1.95,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 7.898,
+                "threshold": 1.5947,
+                "kpi_severity": 4.9525
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4777,
+                "threshold": 0.3089,
+                "kpi_severity": 50.1014
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 14.9898,
+                "threshold": 0.2135,
+                "kpi_severity": 70.2196
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 10.537,
+                "threshold": 2.2122,
+                "kpi_severity": 4.7632
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 2261.0916,
+                "threshold": 1.434,
+                "kpi_severity": 1576.7375
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:52:57.008873+00:00",
+        "chunk_start": "2026-01-15T13:51:44",
+        "chunk_end": "2026-01-15T13:52:43",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 71.81263732910156,
+            "is_anomalous": true,
+            "severity_ratio": 1.79,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 9.2954,
+                "threshold": 1.5947,
+                "kpi_severity": 5.8288
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4988,
+                "threshold": 0.3089,
+                "kpi_severity": 50.1697
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 13.9644,
+                "threshold": 0.2135,
+                "kpi_severity": 65.4161
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 10.4182,
+                "threshold": 2.2122,
+                "kpi_severity": 4.7095
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1853.5616,
+                "threshold": 1.434,
+                "kpi_severity": 1292.5527
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:53:09.446927+00:00",
+        "chunk_start": "2026-01-15T13:51:57",
+        "chunk_end": "2026-01-15T13:52:56",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 59.60780715942383,
+            "is_anomalous": true,
+            "severity_ratio": 1.49,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 10.5169,
+                "threshold": 1.5947,
+                "kpi_severity": 6.5947
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.5829,
+                "threshold": 0.3089,
+                "kpi_severity": 50.442
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 12.5183,
+                "threshold": 0.2135,
+                "kpi_severity": 58.6419
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 10.5754,
+                "threshold": 2.2122,
+                "kpi_severity": 4.7806
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1409.7468,
+                "threshold": 1.434,
+                "kpi_severity": 983.0653
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:53:21.186548+00:00",
+        "chunk_start": "2026-01-15T13:52:08",
+        "chunk_end": "2026-01-15T13:53:07",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 74.53485107421875,
+            "is_anomalous": true,
+            "severity_ratio": 1.86,
+            "violations": 7,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors",
+                "kpm_drb_ue_thp_ul",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 11.7297,
+                "threshold": 1.5947,
+                "kpi_severity": 7.3552
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.7427,
+                "threshold": 0.3089,
+                "kpi_severity": 50.9592
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 11.4401,
+                "threshold": 0.2135,
+                "kpi_severity": 53.5911
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 10.3923,
+                "threshold": 2.2122,
+                "kpi_severity": 4.6978
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1041.996,
+                "threshold": 1.434,
+                "kpi_severity": 726.6199
+            },
+            {
+                "feature_id": "kpm_drb_ue_thp_ul",
+                "reconstruction_error": 853.7744,
+                "threshold": 544.5427,
+                "kpi_severity": 1.5679
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 4.736,
+                "threshold": 3.9392,
+                "kpi_severity": 1.2023
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T13:59:49.008639+00:00",
+        "chunk_start": "2026-01-15T13:58:35",
+        "chunk_end": "2026-01-15T13:59:34",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 35.21754837036133,
+            "is_anomalous": true,
+            "severity_ratio": 0.88,
+            "violations": 6,
+            "violated_features": [
+                "mac_pusch_snr",
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 5.3926,
+                "threshold": 3.865,
+                "kpi_severity": 1.3952
+            },
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 2.6722,
+                "threshold": 1.5947,
+                "kpi_severity": 1.6756
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 9.3123,
+                "threshold": 0.3089,
+                "kpi_severity": 30.144
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 4.6244,
+                "threshold": 0.2135,
+                "kpi_severity": 21.663
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 4.6448,
+                "threshold": 2.2122,
+                "kpi_severity": 2.0997
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 214.7844,
+                "threshold": 1.434,
+                "kpi_severity": 149.7766
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:00:01.082240+00:00",
+        "chunk_start": "2026-01-15T13:58:49",
+        "chunk_end": "2026-01-15T13:59:48",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 6.505599498748779,
+            "is_anomalous": true,
+            "severity_ratio": 0.16,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 5.5807,
+                "threshold": 0.3089,
+                "kpi_severity": 18.0648
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 3.7476,
+                "threshold": 0.2135,
+                "kpi_severity": 17.5556
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.3885,
+                "threshold": 2.2122,
+                "kpi_severity": 1.0797
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 5.4779,
+                "threshold": 1.434,
+                "kpi_severity": 3.8199
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:00:13.260814+00:00",
+        "chunk_start": "2026-01-15T13:59:01",
+        "chunk_end": "2026-01-15T14:00:00",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 5.303571701049805,
+            "is_anomalous": true,
+            "severity_ratio": 0.13,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.0251,
+                "threshold": 0.3089,
+                "kpi_severity": 9.7923
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 2.1667,
+                "threshold": 0.2135,
+                "kpi_severity": 10.1499
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 4.7621,
+                "threshold": 1.434,
+                "kpi_severity": 3.3208
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:01:03.306317+00:00",
+        "chunk_start": "2026-01-15T13:59:51",
+        "chunk_end": "2026-01-15T14:00:50",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 3.1132102012634277,
+            "is_anomalous": true,
+            "severity_ratio": 0.08,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.3695,
+                "threshold": 0.3089,
+                "kpi_severity": 1.1961
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:01:15.314065+00:00",
+        "chunk_start": "2026-01-15T14:00:03",
+        "chunk_end": "2026-01-15T14:01:02",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.180533409118652,
+            "is_anomalous": true,
+            "severity_ratio": 0.1,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.457,
+                "threshold": 0.3089,
+                "kpi_severity": 11.1903
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:01:26.892462+00:00",
+        "chunk_start": "2026-01-15T14:00:14",
+        "chunk_end": "2026-01-15T14:01:13",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 6.218960762023926,
+            "is_anomalous": true,
+            "severity_ratio": 0.16,
+            "violations": 2,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 6.0086,
+                "threshold": 0.3089,
+                "kpi_severity": 19.4499
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.2238,
+                "threshold": 2.2122,
+                "kpi_severity": 1.0053
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:01:38.313127+00:00",
+        "chunk_start": "2026-01-15T14:00:26",
+        "chunk_end": "2026-01-15T14:01:25",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 6.981983184814453,
+            "is_anomalous": true,
+            "severity_ratio": 0.17,
+            "violations": 2,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 9.0937,
+                "threshold": 0.3089,
+                "kpi_severity": 29.4364
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 3.2308,
+                "threshold": 2.2122,
+                "kpi_severity": 1.4605
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:03:17.486955+00:00",
+        "chunk_start": "2026-01-15T14:02:03",
+        "chunk_end": "2026-01-15T14:03:02",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 73.16708374023438,
+            "is_anomalous": true,
+            "severity_ratio": 1.83,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 8.7049,
+                "threshold": 1.5947,
+                "kpi_severity": 5.4585
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 15.4225,
+                "threshold": 0.3089,
+                "kpi_severity": 49.9227
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 12.7494,
+                "threshold": 0.2135,
+                "kpi_severity": 59.7245
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 10.3647,
+                "threshold": 2.2122,
+                "kpi_severity": 4.6853
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1604.6665,
+                "threshold": 1.434,
+                "kpi_severity": 1118.9895
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:03:28.095517+00:00",
+        "chunk_start": "2026-01-15T14:02:15",
+        "chunk_end": "2026-01-15T14:03:14",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 88.22987365722656,
+            "is_anomalous": true,
+            "severity_ratio": 2.2,
+            "violations": 7,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors",
+                "kpm_drb_ue_thp_ul",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 7.5383,
+                "threshold": 1.5947,
+                "kpi_severity": 4.727
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 12.9909,
+                "threshold": 0.3089,
+                "kpi_severity": 42.0516
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 10.1017,
+                "threshold": 0.2135,
+                "kpi_severity": 47.3214
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 9.6904,
+                "threshold": 2.2122,
+                "kpi_severity": 4.3805
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 1110.0042,
+                "threshold": 1.434,
+                "kpi_severity": 774.0444
+            },
+            {
+                "feature_id": "kpm_drb_ue_thp_ul",
+                "reconstruction_error": 1079.5665,
+                "threshold": 544.5427,
+                "kpi_severity": 1.9825
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 6.2276,
+                "threshold": 3.9392,
+                "kpi_severity": 1.5809
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:03:38.637465+00:00",
+        "chunk_start": "2026-01-15T14:02:26",
+        "chunk_end": "2026-01-15T14:03:25",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 36.3140983581543,
+            "is_anomalous": true,
+            "severity_ratio": 0.91,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 6.0626,
+                "threshold": 1.5947,
+                "kpi_severity": 3.8016
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 10.1609,
+                "threshold": 0.3089,
+                "kpi_severity": 32.8909
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 7.2695,
+                "threshold": 0.2135,
+                "kpi_severity": 34.0539
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 7.8248,
+                "threshold": 2.2122,
+                "kpi_severity": 3.5372
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 651.7735,
+                "threshold": 1.434,
+                "kpi_severity": 454.5042
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:03:49.196799+00:00",
+        "chunk_start": "2026-01-15T14:02:37",
+        "chunk_end": "2026-01-15T14:03:36",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 26.916170120239258,
+            "is_anomalous": true,
+            "severity_ratio": 0.67,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 4.5967,
+                "threshold": 1.5947,
+                "kpi_severity": 2.8824
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 8.54,
+                "threshold": 0.3089,
+                "kpi_severity": 27.644
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 4.4409,
+                "threshold": 0.2135,
+                "kpi_severity": 20.8034
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 6.3568,
+                "threshold": 2.2122,
+                "kpi_severity": 2.8736
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 212.0151,
+                "threshold": 1.434,
+                "kpi_severity": 147.8455
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:03:59.723680+00:00",
+        "chunk_start": "2026-01-15T14:02:47",
+        "chunk_end": "2026-01-15T14:03:46",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 18.17796516418457,
+            "is_anomalous": true,
+            "severity_ratio": 0.45,
+            "violations": 5,
+            "violated_features": [
+                "mac_ul_bler",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_bler",
+                "reconstruction_error": 2.9093,
+                "threshold": 1.5947,
+                "kpi_severity": 1.8243
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 6.6617,
+                "threshold": 0.3089,
+                "kpi_severity": 21.564
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 2.9844,
+                "threshold": 0.2135,
+                "kpi_severity": 13.9804
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 6.1287,
+                "threshold": 2.2122,
+                "kpi_severity": 2.7705
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 161.5704,
+                "threshold": 1.434,
+                "kpi_severity": 112.6686
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:04:10.225078+00:00",
+        "chunk_start": "2026-01-15T14:02:58",
+        "chunk_end": "2026-01-15T14:03:57",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 10.591851234436035,
+            "is_anomalous": true,
+            "severity_ratio": 0.26,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.8432,
+                "threshold": 0.3089,
+                "kpi_severity": 12.4405
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 1.2433,
+                "threshold": 0.2135,
+                "kpi_severity": 5.8242
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 6.1488,
+                "threshold": 2.2122,
+                "kpi_severity": 2.7796
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 93.8629,
+                "threshold": 1.434,
+                "kpi_severity": 65.4539
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:04:20.942577+00:00",
+        "chunk_start": "2026-01-15T14:03:08",
+        "chunk_end": "2026-01-15T14:04:07",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 7.708572864532471,
+            "is_anomalous": true,
+            "severity_ratio": 0.19,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 2.2947,
+                "threshold": 0.3089,
+                "kpi_severity": 7.428
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.4913,
+                "threshold": 0.2135,
+                "kpi_severity": 2.3015
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 5.5993,
+                "threshold": 2.2122,
+                "kpi_severity": 2.5312
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.3119,
+                "threshold": 1.434,
+                "kpi_severity": 4.4015
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:04:31.555027+00:00",
+        "chunk_start": "2026-01-15T14:03:19",
+        "chunk_end": "2026-01-15T14:04:18",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 7.580868721008301,
+            "is_anomalous": true,
+            "severity_ratio": 0.19,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 2.1258,
+                "threshold": 0.3089,
+                "kpi_severity": 6.8812
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.3228,
+                "threshold": 0.2135,
+                "kpi_severity": 1.5122
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 5.2293,
+                "threshold": 2.2122,
+                "kpi_severity": 2.3639
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 2.5799,
+                "threshold": 1.434,
+                "kpi_severity": 1.7991
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:04:42.520664+00:00",
+        "chunk_start": "2026-01-15T14:03:30",
+        "chunk_end": "2026-01-15T14:04:29",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 7.848839282989502,
+            "is_anomalous": true,
+            "severity_ratio": 0.2,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 2.1855,
+                "threshold": 0.3089,
+                "kpi_severity": 7.0745
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.3752,
+                "threshold": 0.2135,
+                "kpi_severity": 1.7576
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 5.081,
+                "threshold": 2.2122,
+                "kpi_severity": 2.2969
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 2.6649,
+                "threshold": 1.434,
+                "kpi_severity": 1.8583
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:04:53.095320+00:00",
+        "chunk_start": "2026-01-15T14:03:40",
+        "chunk_end": "2026-01-15T14:04:39",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 15.315783500671387,
+            "is_anomalous": true,
+            "severity_ratio": 0.38,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.3208,
+                "threshold": 0.3089,
+                "kpi_severity": 1.0384
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2343,
+                "threshold": 0.2135,
+                "kpi_severity": 1.0976
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 4.4026,
+                "threshold": 2.2122,
+                "kpi_severity": 1.9902
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:05:03.692120+00:00",
+        "chunk_start": "2026-01-15T14:03:51",
+        "chunk_end": "2026-01-15T14:04:50",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 6.041621208190918,
+            "is_anomalous": true,
+            "severity_ratio": 0.15,
+            "violations": 4,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.5222,
+                "threshold": 0.3089,
+                "kpi_severity": 1.6904
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.4039,
+                "threshold": 0.2135,
+                "kpi_severity": 1.8921
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.8545,
+                "threshold": 2.2122,
+                "kpi_severity": 1.2904
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.3128,
+                "threshold": 1.434,
+                "kpi_severity": 4.4021
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:05:14.212211+00:00",
+        "chunk_start": "2026-01-15T14:04:02",
+        "chunk_end": "2026-01-15T14:05:01",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.286917209625244,
+            "is_anomalous": true,
+            "severity_ratio": 0.11,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.554,
+                "threshold": 0.3089,
+                "kpi_severity": 1.7933
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.4118,
+                "threshold": 0.2135,
+                "kpi_severity": 1.9291
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.3297,
+                "threshold": 1.434,
+                "kpi_severity": 4.4139
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:05:24.780483+00:00",
+        "chunk_start": "2026-01-15T14:04:12",
+        "chunk_end": "2026-01-15T14:05:11",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.042087078094482,
+            "is_anomalous": true,
+            "severity_ratio": 0.1,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.3411,
+                "threshold": 0.3089,
+                "kpi_severity": 1.1041
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2657,
+                "threshold": 0.2135,
+                "kpi_severity": 1.2447
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.1803,
+                "threshold": 1.434,
+                "kpi_severity": 4.3097
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:05:35.361641+00:00",
+        "chunk_start": "2026-01-15T14:04:23",
+        "chunk_end": "2026-01-15T14:05:22",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.21256685256958,
+            "is_anomalous": true,
+            "severity_ratio": 0.11,
+            "violations": 2,
+            "violated_features": [
+                "mac_ul_harq3",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2257,
+                "threshold": 0.2135,
+                "kpi_severity": 1.0573
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.097,
+                "threshold": 1.434,
+                "kpi_severity": 4.2516
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:05:45.954395+00:00",
+        "chunk_start": "2026-01-15T14:04:33",
+        "chunk_end": "2026-01-15T14:05:32",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.309861660003662,
+            "is_anomalous": true,
+            "severity_ratio": 0.11,
+            "violations": 1,
+            "violated_features": [
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.064,
+                "threshold": 1.434,
+                "kpi_severity": 4.2286
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:05:56.560777+00:00",
+        "chunk_start": "2026-01-15T14:04:44",
+        "chunk_end": "2026-01-15T14:05:43",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 4.51755428314209,
+            "is_anomalous": true,
+            "severity_ratio": 0.11,
+            "violations": 1,
+            "violated_features": [
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 6.0311,
+                "threshold": 1.434,
+                "kpi_severity": 4.2057
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:09:30.104671+00:00",
+        "chunk_start": "2026-01-15T14:08:17",
+        "chunk_end": "2026-01-15T14:09:16",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 3.3213579654693604,
+            "is_anomalous": true,
+            "severity_ratio": 0.08,
+            "violations": 2,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.8609,
+                "threshold": 0.3089,
+                "kpi_severity": 2.7867
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2714,
+                "threshold": 0.2135,
+                "kpi_severity": 1.2714
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:09:40.646698+00:00",
+        "chunk_start": "2026-01-15T14:08:28",
+        "chunk_end": "2026-01-15T14:09:27",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 3.856395721435547,
+            "is_anomalous": true,
+            "severity_ratio": 0.1,
+            "violations": 2,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 2.0332,
+                "threshold": 0.3089,
+                "kpi_severity": 6.5815
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2316,
+                "threshold": 0.2135,
+                "kpi_severity": 1.0849
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:09:51.046675+00:00",
+        "chunk_start": "2026-01-15T14:08:38",
+        "chunk_end": "2026-01-15T14:09:37",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 11.795570373535156,
+            "is_anomalous": true,
+            "severity_ratio": 0.29,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.2315,
+                "threshold": 0.3089,
+                "kpi_severity": 10.4604
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2315,
+                "threshold": 0.2135,
+                "kpi_severity": 1.0845
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.2125,
+                "threshold": 2.2122,
+                "kpi_severity": 1.0002
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:10:01.608366+00:00",
+        "chunk_start": "2026-01-15T14:08:49",
+        "chunk_end": "2026-01-15T14:09:48",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 22.743637084960938,
+            "is_anomalous": true,
+            "severity_ratio": 0.57,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.606,
+                "threshold": 0.3089,
+                "kpi_severity": 11.6726
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2398,
+                "threshold": 0.2135,
+                "kpi_severity": 1.1233
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.3335,
+                "threshold": 2.2122,
+                "kpi_severity": 1.0549
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:10:12.151880+00:00",
+        "chunk_start": "2026-01-15T14:08:59",
+        "chunk_end": "2026-01-15T14:09:58",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 21.029876708984375,
+            "is_anomalous": true,
+            "severity_ratio": 0.53,
+            "violations": 3,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 4.0996,
+                "threshold": 0.3089,
+                "kpi_severity": 13.2704
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2477,
+                "threshold": 0.2135,
+                "kpi_severity": 1.1603
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.599,
+                "threshold": 2.2122,
+                "kpi_severity": 1.1749
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:10:22.681975+00:00",
+        "chunk_start": "2026-01-15T14:09:10",
+        "chunk_end": "2026-01-15T14:10:09",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 13.331812858581543,
+            "is_anomalous": true,
+            "severity_ratio": 0.33,
+            "violations": 2,
+            "violated_features": [
+                "mac_ul_harq2",
+                "mac_ul_mcs1"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.6972,
+                "threshold": 0.3089,
+                "kpi_severity": 11.9679
+            },
+            {
+                "feature_id": "mac_ul_mcs1",
+                "reconstruction_error": 2.6388,
+                "threshold": 2.2122,
+                "kpi_severity": 1.1929
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:10:33.259982+00:00",
+        "chunk_start": "2026-01-15T14:09:21",
+        "chunk_end": "2026-01-15T14:10:20",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 14.880541801452637,
+            "is_anomalous": true,
+            "severity_ratio": 0.37,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 3.2352,
+                "threshold": 0.3089,
+                "kpi_severity": 10.4724
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:10:44.549916+00:00",
+        "chunk_start": "2026-01-15T14:09:32",
+        "chunk_end": "2026-01-15T14:10:31",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 13.766694068908691,
+            "is_anomalous": true,
+            "severity_ratio": 0.34,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 1.2693,
+                "threshold": 0.3089,
+                "kpi_severity": 4.1087
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:10:55.090434+00:00",
+        "chunk_start": "2026-01-15T14:09:42",
+        "chunk_end": "2026-01-15T14:10:41",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 15.607061386108398,
+            "is_anomalous": true,
+            "severity_ratio": 0.39,
+            "violations": 1,
+            "violated_features": [
+                "mac_ul_harq2"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.8686,
+                "threshold": 0.3089,
+                "kpi_severity": 2.8117
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:13:34.627956+00:00",
+        "chunk_start": "2026-01-15T14:12:22",
+        "chunk_end": "2026-01-15T14:13:21",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 86.14167022705078,
+            "is_anomalous": true,
+            "severity_ratio": 2.15,
+            "violations": 2,
+            "violated_features": [
+                "mac_pusch_snr",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 12.1683,
+                "threshold": 3.865,
+                "kpi_severity": 3.1483
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 28.3318,
+                "threshold": 3.9392,
+                "kpi_severity": 7.1922
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:13:44.987565+00:00",
+        "chunk_start": "2026-01-15T14:12:32",
+        "chunk_end": "2026-01-15T14:13:31",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 144.47640991210938,
+            "is_anomalous": true,
+            "severity_ratio": 3.61,
+            "violations": 2,
+            "violated_features": [
+                "mac_pusch_snr",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 26.8915,
+                "threshold": 3.865,
+                "kpi_severity": 6.9577
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 53.9952,
+                "threshold": 3.9392,
+                "kpi_severity": 13.707
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:13:55.547152+00:00",
+        "chunk_start": "2026-01-15T14:12:43",
+        "chunk_end": "2026-01-15T14:13:50",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 166.71243286132812,
+            "is_anomalous": true,
+            "severity_ratio": 4.16,
+            "violations": 6,
+            "violated_features": [
+                "mac_pucch_snr",
+                "mac_pusch_snr",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pucch_snr",
+                "reconstruction_error": 3.1528,
+                "threshold": 1.5228,
+                "kpi_severity": 2.0705
+            },
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 31.1324,
+                "threshold": 3.865,
+                "kpi_severity": 8.055
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.4024,
+                "threshold": 0.3089,
+                "kpi_severity": 1.3026
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.3167,
+                "threshold": 0.2135,
+                "kpi_severity": 1.4836
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 4.4272,
+                "threshold": 1.434,
+                "kpi_severity": 3.0872
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 58.91,
+                "threshold": 3.9392,
+                "kpi_severity": 14.9546
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:14:06.074089+00:00",
+        "chunk_start": "2026-01-15T14:12:53",
+        "chunk_end": "2026-01-15T14:14:00",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 162.252197265625,
+            "is_anomalous": true,
+            "severity_ratio": 4.05,
+            "violations": 6,
+            "violated_features": [
+                "mac_pucch_snr",
+                "mac_pusch_snr",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pucch_snr",
+                "reconstruction_error": 3.1005,
+                "threshold": 1.5228,
+                "kpi_severity": 2.0361
+            },
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 31.1582,
+                "threshold": 3.865,
+                "kpi_severity": 8.0616
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.4024,
+                "threshold": 0.3089,
+                "kpi_severity": 1.3026
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.3167,
+                "threshold": 0.2135,
+                "kpi_severity": 1.4836
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 4.4273,
+                "threshold": 1.434,
+                "kpi_severity": 3.0873
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 60.2135,
+                "threshold": 3.9392,
+                "kpi_severity": 15.2855
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:14:16.603781+00:00",
+        "chunk_start": "2026-01-15T14:13:04",
+        "chunk_end": "2026-01-15T14:14:11",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 172.82151794433594,
+            "is_anomalous": true,
+            "severity_ratio": 4.32,
+            "violations": 6,
+            "violated_features": [
+                "mac_pucch_snr",
+                "mac_pusch_snr",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pucch_snr",
+                "reconstruction_error": 3.1424,
+                "threshold": 1.5228,
+                "kpi_severity": 2.0636
+            },
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 31.2502,
+                "threshold": 3.865,
+                "kpi_severity": 8.0854
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.4024,
+                "threshold": 0.3089,
+                "kpi_severity": 1.3026
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.3167,
+                "threshold": 0.2135,
+                "kpi_severity": 1.4836
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 4.4272,
+                "threshold": 1.434,
+                "kpi_severity": 3.0872
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 60.5239,
+                "threshold": 3.9392,
+                "kpi_severity": 15.3643
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:14:27.085099+00:00",
+        "chunk_start": "2026-01-15T14:13:14",
+        "chunk_end": "2026-01-15T14:14:21",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 152.233642578125,
+            "is_anomalous": true,
+            "severity_ratio": 3.8,
+            "violations": 6,
+            "violated_features": [
+                "mac_pucch_snr",
+                "mac_pusch_snr",
+                "mac_ul_harq2",
+                "mac_ul_harq3",
+                "mac_ulsch_errors",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pucch_snr",
+                "reconstruction_error": 3.1582,
+                "threshold": 1.5228,
+                "kpi_severity": 2.074
+            },
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 31.3399,
+                "threshold": 3.865,
+                "kpi_severity": 8.1086
+            },
+            {
+                "feature_id": "mac_ul_harq2",
+                "reconstruction_error": 0.3424,
+                "threshold": 0.3089,
+                "kpi_severity": 1.1084
+            },
+            {
+                "feature_id": "mac_ul_harq3",
+                "reconstruction_error": 0.2646,
+                "threshold": 0.2135,
+                "kpi_severity": 1.2395
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 4.3444,
+                "threshold": 1.434,
+                "kpi_severity": 3.0295
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 61.8859,
+                "threshold": 3.9392,
+                "kpi_severity": 15.7101
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:14:37.608173+00:00",
+        "chunk_start": "2026-01-15T14:13:25",
+        "chunk_end": "2026-01-15T14:14:32",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 85.10907745361328,
+            "is_anomalous": true,
+            "severity_ratio": 2.13,
+            "violations": 4,
+            "violated_features": [
+                "mac_pucch_snr",
+                "mac_pusch_snr",
+                "mac_ulsch_errors",
+                "kpm_rru_prb_used_ul"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pucch_snr",
+                "reconstruction_error": 3.1751,
+                "threshold": 1.5228,
+                "kpi_severity": 2.0851
+            },
+            {
+                "feature_id": "mac_pusch_snr",
+                "reconstruction_error": 15.2498,
+                "threshold": 3.865,
+                "kpi_severity": 3.9456
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 3.9288,
+                "threshold": 1.434,
+                "kpi_severity": 2.7397
+            },
+            {
+                "feature_id": "kpm_rru_prb_used_ul",
+                "reconstruction_error": 30.3346,
+                "threshold": 3.9392,
+                "kpi_severity": 7.7006
+            }
+        ]
+    },
+    {
+        "timestamp_utc": "2026-01-15T14:14:49.497926+00:00",
+        "chunk_start": "2026-01-15T14:13:44",
+        "chunk_end": "2026-01-15T14:14:43",
+        "model": {
+            "type": "LSTM_Autoencoder",
+            "window_sec": 60
+        },
+        "anomaly": {
+            "score": 9.228206634521484,
+            "is_anomalous": true,
+            "severity_ratio": 0.23,
+            "violations": 2,
+            "violated_features": [
+                "mac_pucch_snr",
+                "mac_ulsch_errors"
+            ]
+        },
+        "top_features": [
+            {
+                "feature_id": "mac_pucch_snr",
+                "reconstruction_error": 2.217,
+                "threshold": 1.5228,
+                "kpi_severity": 1.4559
+            },
+            {
+                "feature_id": "mac_ulsch_errors",
+                "reconstruction_error": 3.9288,
+                "threshold": 1.434,
+                "kpi_severity": 2.7397
+            }
+        ]
+    }
+]

@@ -11,8 +11,8 @@ Each dataset is self-contained under `datasets/<dataset-id>` and includes:
 
 | Dataset ID | Use case | What it contains | Duration | Granularity |
 |-----------|----------|------------------|----------|-------------|
-| `anomaly-detection-persistent-interference` | Anomaly detection | 5G KPIs + binary persistent anomaly label | ~2 hours | 1s |
-| `ran-kpi-configuration` | RAN config ↔ KPI analysis / optimization | RAN config parameters + KPIs (DL/UL, MCS, SNR, ACK/NACK, LDPC, etc.) | minutes–hours | 1s |
+| `anomaly-detection-persistent-interference` | Anomaly detection | 5G KPIs & binary persistent anomaly label | ~2 hours | 1s |
+| `ran-kpi-configuration` | RAN config - KPI analysis / optimization | RAN config parameters & KPIs (DL/UL, MCS, SNR, ACK/NACK, LDPC, etc.) | minutes–hours | 1s |
 
 See `docs/dataset_index.md` for more details.
 
