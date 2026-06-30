@@ -1,0 +1,65 @@
+id: indoor-positioning
+title: "5G ISAC Indoor Positioning Dataset (SRS-based, Single & Multi-UE)"
+owner: "BubbleRAN"
+consumer: ""
+author: "Karlyoo"
+version: "1.0"
+grade: "dev"
+license: "unknown"
+license_url: ""
+copyright: ""
+date_produced: "2026-06-30"
+last_updated: "2026-06-30"
+format: "jsonl, json"
+duration: "~minutes per capture"
+granularity: "per-frame (hardware epoch)"
+location:
+  name: "Laboratory, indoor"
+  gps: []
+contact: "info@bubbleran.com"
+tags:
+  - "5G"
+  - "ISAC"
+  - "positioning"
+  - "indoor-localization"
+  - "SRS"
+  - "O-RAN"
+  - "machine-learning"
+  - "random-forest"
+scenario:
+  environment: "Laboratory, indoor"
+  sensing_target: "Single UE & Multi-UE"
+  ue: "Google Pixel 7"
+  los: "Normal operation and targeted human-blockage disturbances"
+  mobility: "U-shape walking paths and stationary points"
+  processing: "Real-time extraction of CIR taps and frequency-domain amplitudes"
+radio:
+  frontend: "OAI-7.2 fronthaul"
+  ran_vendor: "BubbleRAN (O-RAN compatible)"
+  antenna_array: "4 external antennas"
+  signal_type: "Sounding Reference Signal (SRS)"
+  fft_size: 2048
+datasets:
+  - file: "data/raw/detection_dataset.jsonl"
+    description: "Real-time SRS-based disturbance detection (748 samples). Frequency-domain amplitude and phase per antenna; suitable for detecting human blockage events."
+    samples: 748
+  - file: "data/raw/dataset_single_ue.jsonl"
+    description: "Single-UE 2D localization dataset (542 samples). Includes 32-D ML features (CIR taps, antenna dB, dx/dy) and ground-truth (x, y) coordinates. UE walked a U-shape path."
+    samples: 542
+  - file: "data/raw/dataset_multiues.jsonl"
+    description: "Multi-UE spatial tracking dataset (765 samples). Extends single-UE localization with per-UE identifiers, spatial heatmaps, and velocity estimates."
+    samples: 765
+  - file: "data/raw/labphy_env.json"
+    description: "Raw calibration environment capture used to train the Random Forest regressor (large time-series of ~966k lines)."
+  - file: "data/raw/model_meta_v26.json"
+    description: "Metadata for the trained Random Forest model v26: feature spec, hyperparameters, evaluation metrics (test MAE=0.124 m, RMSE=0.260 m)."
+model:
+  version: "v26"
+  type: "RandomForestRegressor"
+  feature_dim: 32
+  feature_spec: "cir24+db4+dxdy2+meanmax2"
+  cir_taps: 16
+  n_estimators: 100
+  max_depth: 12
+  test_mae_m: 0.124
+  test_rmse_m: 0.260
